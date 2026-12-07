@@ -14,5 +14,9 @@ func main() {
 
 }
 
-func part1(data []string) {
+func part1(_ []string) {
+	micro := NewMicrowave("[8] [123]")
+	score := micro.GetScoreByKeyIdx([]int{1})
+	fmt.Printf("score: %d\n", score)
+
 }

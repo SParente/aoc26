@@ -1,7 +1,6 @@
 package main
 
 import (
-	"fmt"
 	"strings"
 )
 
@@ -26,7 +25,6 @@ func NewMicrowave(val string) *Microwave {
 func (m *Microwave) GetScoreByKeyIdx(idx []int) int {
 	score := 0
 	for _, v := range idx {
-		fmt.Printf("keys: %s. Value: %d\n", m.keys, v)
 		score = m.keys[v].press(score)
 	}
 	return score
